@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 🔹 Header -->
+    <header>
+        <h1>🛒 Toko Online Sederhana</h1>
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#">Produk</a>
+            <a href="#">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- 🔹 Daftar Produk -->
+    <section class="product-list">
+        <div class="product">
+            <img src="https://picsum.photos/200?random=1" alt="Produk 1">
+            <h3>Kaos Polos</h3>
+            <p>Rp 75.000</p>
+            <button onclick="addToCart('Kaos Polos', 75000)">Tambah ke Keranjang</button>
+        </div>
+        <div class="product">
+            <img src="https://picsum.photos/200?random=2" alt="Produk 2">
+            <h3>Sepatu Sport</h3>
+            <p>Rp 250.000</p>
+            <button onclick="addToCart('Sepatu Sport', 250000)">Tambah ke Keranjang</button>
+        </div>
+        <div class="product">
+            <img src="https://picsum.photos/200?random=3" alt="Produk 3">
+            <h3>Topi Stylish</h3>
+            <p>Rp 50.000</p>
+            <button onclick="addToCart('Topi Stylish', 50000)">Tambah ke Keranjang</button>
+        </div>
+    </section>
+
+    <!-- 🔹 Keranjang -->
+    <section class="cart">
+        <h2>🛍️ Keranjang Belanja</h2>
+        <ul id="cart-items"></ul>
+        <p id="total">Total: Rp 0</p>
+        <button id="checkout-btn" onclick="checkout()">Checkout</button>
+    </section>
+
+    <!-- 🔹 Footer -->
+    <footer>
+        <p>© 2025 Toko Online Sederhana - Dibuat dengan ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
